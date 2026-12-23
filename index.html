@@ -1,1 +1,115 @@
-NEO_API_URL_PLACEHOLDER_FIX
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><meta name="description" content="NEO — Reclaim Your Life. A private bilingual 90-day recovery and self-growth companion.">
+<title>NEO — Reclaim Your Life</title>
+<style>
+:root{--bg:#080d18;--panel:rgba(16,25,43,.88);--panel2:#131f35;--ink:#f3f7ff;--muted:#a7b5ca;--line:#283953;--mint:#62e6ce;--blue:#88a6ff;--gold:#f3ca7b;--danger:#ff8c9b;--shadow:0 24px 70px #0006}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1a3a54 0,transparent 34%),radial-gradient(ellipse at 0% 45%,#171b39 0,transparent 34%),var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#070b14b5,#070b14df),url("assets/focus-1.jpg") center/cover;opacity:.24;pointer-events:none}
+a{color:var(--mint)}button,input,textarea,select{font:inherit}button{cursor:pointer;color:var(--ink);border:1px solid var(--line);background:#18253b;border-radius:13px;padding:11px 15px;transition:.2s}button:hover{transform:translateY(-1px);border-color:#6c8ab2}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.primary{background:linear-gradient(115deg,#38cdb8,#829cff);color:#06121b;border:0;font-weight:850}.soft{background:#ffffff09}.danger{border-color:#713c51;color:#ffb2bd}.wrap{max-width:1180px;margin:auto;padding:22px 24px 50px}
+header{height:70px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #ffffff12}.brand{font-weight:950;font-size:1.35rem;letter-spacing:3px}.brand b{color:var(--mint)}.brand small{display:block;color:var(--muted);font-size:.59rem;letter-spacing:2px;font-weight:600;margin-top:-5px}.header-actions{display:flex;gap:8px;align-items:center}
+.hero{position:relative;overflow:hidden;border:1px solid #ffffff19;border-radius:30px;margin:25px 0 20px;padding:clamp(28px,6vw,72px);background:linear-gradient(110deg,#0c1729ee 0%,#101d30d9 55%,#142d3cbb 100%),url("assets/focus-1.jpg") center/cover;box-shadow:var(--shadow)}
+.eyebrow{color:var(--mint);font-weight:850;font-size:.73rem;letter-spacing:2.4px;text-transform:uppercase}.hero h1{font-size:clamp(2.5rem,7vw,5.8rem);line-height:.99;letter-spacing:-.055em;max-width:790px;margin:16px 0}.hero p{max-width:650px;color:#c0ccdc;font-size:1.05rem}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.hero-note{display:flex;gap:10px;align-items:center;margin-top:30px;color:#c2d1e4;font-size:.84rem}.dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 18px var(--mint)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat,.card{background:var(--panel);border:1px solid #ffffff16;border-radius:22px;box-shadow:var(--shadow);backdrop-filter:blur(16px)}.stat{padding:18px}.stat small{display:block;color:var(--muted)}.stat strong{font-size:1.9rem;letter-spacing:-1px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{padding:22px}.wide{grid-column:span 8}.side{grid-column:span 4}.half{grid-column:span 6}.full{grid-column:1/-1}.card-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.card h2{font-size:1.13rem;margin:0 0 6px}.muted{color:var(--muted)}.tag{font-size:.72rem;color:var(--mint);border:1px solid #62e6ce44;background:#62e6ce0d;border-radius:30px;padding:5px 10px;white-space:nowrap}
+.progress-number{font-size:3.1rem;font-weight:900;letter-spacing:-3px}.progress-number small{font-size:.9rem;color:var(--muted);letter-spacing:0}.bar{height:11px;border-radius:30px;background:#26354c;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--mint),var(--blue));border-radius:30px;transition:width .35s}.days{display:grid;grid-template-columns:repeat(15,1fr);gap:7px;margin-top:18px}.day{aspect-ratio:1;border:1px solid #ffffff19;border-radius:9px;display:grid;place-items:center;font-size:.72rem;color:#8fa0b8;background:#ffffff04}.day.done{background:#1c8175;color:white;border-color:#66e9d3}.day.today{outline:2px solid var(--gold);outline-offset:1px}
+.mission{display:flex;gap:11px;align-items:center;padding:12px 0;border-bottom:1px solid #ffffff12}.mission:last-child{border:0}.mission input{width:18px;height:18px;accent-color:var(--mint)}.mission label{flex:1}.mission.done label{text-decoration:line-through;color:#71839d}.field{width:100%;background:#0b1423;color:var(--ink);border:1px solid var(--line);border-radius:13px;padding:12px;margin:7px 0}.field::placeholder{color:#73849d}.timer{font-size:4rem;font-weight:900;text-align:center;letter-spacing:-3px;margin:10px}.timer-ring{width:220px;height:220px;margin:14px auto;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at center,#101b2e 61%,transparent 63%),conic-gradient(var(--mint) var(--timer-pct,0%),#2a3850 0);box-shadow:0 0 45px #62e6ce12}.coach{padding:15px;background:#0a1423;border:1px solid #ffffff12;border-radius:14px;margin-top:12px;color:#d3dfef;min-height:74px}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pill{display:inline-flex;padding:6px 11px;border:1px solid var(--line);border-radius:30px;color:var(--muted);font-size:.78rem;margin:4px 4px 0 0}
+.breath{min-height:180px;display:grid;place-items:center;text-align:center}.breath-circle{width:116px;height:116px;border-radius:50%;background:radial-gradient(circle,#62e6ce77,#62e6ce0a 68%);border:1px solid #62e6ce88;display:grid;place-items:center;box-shadow:0 0 50px #62e6ce22;transition:transform 4s ease}.breath-circle.expand{transform:scale(1.35)}
+.journal-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem}.history{display:grid;gap:8px;margin-top:12px}.entry{background:#0b1423;border:1px solid #ffffff12;border-radius:12px;padding:12px}.entry small{color:var(--muted)}
+.fb{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px 22px;background:linear-gradient(105deg,#172d4c,#123c46);border:1px solid #5f9bba55;border-radius:20px;margin-top:17px}.fb strong{display:block;font-size:1.05rem}.fb p{margin:3px 0 0;color:#b7c9dd;font-size:.88rem}.fb a{display:inline-flex;text-decoration:none;white-space:nowrap;background:#e8f5ff;color:#12345a;padding:11px 16px;border-radius:12px;font-weight:850}
+footer{text-align:center;color:#8292aa;padding:28px 0 8px;font-size:.82rem}.footer-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:10px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#e9fff9;color:#071b1a;padding:11px 18px;border-radius:12px;font-weight:750;opacity:0;pointer-events:none;transition:.25s;z-index:10}.toast.show{opacity:1;transform:translate(-50%,0)}
+
+#aiMessages .entry{max-width:88%;white-space:pre-wrap;overflow-wrap:anywhere}
+#aiMessages .entry.user{align-self:flex-end;background:#123a42;border-color:#397a78}
+#aiMessages .entry.assistant{align-self:flex-start}
+#aiSend:disabled{opacity:.55;cursor:wait}
+
+@media(max-width:850px){.wide,.side,.half{grid-column:1/-1}.stats{grid-template-columns:repeat(2,1fr)}.days{grid-template-columns:repeat(10,1fr)}}
+@media(max-width:520px){.wrap{padding:12px}.hero{border-radius:22px;padding:27px 21px}.card{padding:17px}.header-actions button{padding:9px}.brand{font-size:1.15rem}.days{grid-template-columns:repeat(9,1fr)}.fb{align-items:flex-start;flex-direction:column}.timer-ring{width:190px;height:190px}.timer{font-size:3.4rem}}
+</style></head>
+<body><main class="wrap">
+<header><div class="brand">NEO<b>.</b><small>RECLAIM YOUR LIFE</small></div><div class="header-actions"><button id="langBtn" class="soft">বাংলা / EN</button><button id="exportBtn" class="soft">Export data</button></div></header>
+<section class="hero"><div class="eyebrow">A PRIVATE SPACE TO RESET · 90 DAYS</div><h1 id="heroTitle">আজ থেকেই নিজের নিয়ন্ত্রণ ফিরে পাও।</h1><p id="heroSub">একদিনে সব বদলাতে হবে না। প্রতিদিন একটি ভালো সিদ্ধান্ত—এভাবেই তৈরি হয় নতুন অভ্যাস, আত্মবিশ্বাস এবং স্বাধীনতা।</p><div class="actions"><button class="primary" onclick="document.getElementById('tracker').scrollIntoView({behavior:'smooth'})">আমার যাত্রা শুরু <span>↗</span></button><button onclick="document.getElementById('rescue').scrollIntoView({behavior:'smooth'})">৫ মিনিটের Rescue</button></div><div class="hero-note"><i class="dot"></i> Private by default · Your entries stay on this device</div></section>
+<section class="stats"><div class="stat"><small>Recovery progress</small><strong id="statProgress">0%</strong></div><div class="stat"><small>Days completed</small><strong id="statDays">0 / 90</strong></div><div class="stat"><small>Today's missions</small><strong id="statMissions">0 / 4</strong></div><div class="stat"><small>Journal entries</small><strong id="statEntries">0</strong></div></section>
+<section class="grid">
+<article class="card wide" id="tracker"><div class="card-head"><div><h2>90-Day Recovery Journey</h2><div class="muted">প্রতিটি দিন একটি নতুন সুযোগ। ধারাবাহিকতাই আসল জয়।</div></div><span class="tag">YOUR TIMELINE</span></div><div class="progress-number"><span id="count">0</span><small> / 90 days</small></div><div class="bar"><i id="progress"></i></div><div class="muted" id="progressText">তোমার প্রথম দিনটি শুরু করো।</div><div class="actions"><button class="primary" id="completeBtn">আজকের দিন সম্পন্ন ✓</button><button id="undoBtn">শেষ দিন Undo</button></div><div class="days" id="days"></div></article>
+<article class="card side"><div class="card-head"><div><h2>Daily Missions</h2><div class="muted">আজকের চারটি ছোট commitment.</div></div><span class="tag">TODAY</span></div><div id="missions"><div class="mission"><input type="checkbox" id="m0"><label for="m0">১০ মিনিট হাঁটা / Move your body</label></div><div class="mission"><input type="checkbox" id="m1"><label for="m1">Trigger থেকে দূরে থাকা</label></div><div class="mission"><input type="checkbox" id="m2"><label for="m2">ঘুমের আগে ফোন দূরে রাখা</label></div><div class="mission"><input type="checkbox" id="m3"><label for="m3">পানি পান + mindful breathing</label></div></div><div class="coach" id="missionQuote">Small wins create big change.</div></article>
+<article class="card half" id="rescue"><div class="card-head"><div><h2>Emergency Rescue</h2><div class="muted">Urge এলে পরের ৫ মিনিট সামলাও।</div></div><span class="tag">5 MIN RESET</span></div><div class="timer-ring" id="timerRing"><div class="timer" id="timer">05:00</div></div><div class="actions" style="justify-content:center"><button class="primary" id="startTimer">Start</button><button id="pauseTimer">Pause</button><button id="resetTimer">Restart</button></div><p class="muted" id="timerMsg" style="text-align:center">ফোন নামাও, উঠে দাঁড়াও, জায়গা বদলাও।</p></article>
+<article class="card half"><div class="card-head"><div><h2>Recovery Coach</h2><div class="muted">এই মুহূর্তে তোমার কী দরকার?</div></div><span class="tag">GUIDANCE</span></div><select class="field" id="feeling"><option value="urge">তীব্র urge হচ্ছে</option><option value="stress">চাপ / stress</option><option value="bored">বিরক্ত / একা লাগছে</option><option value="slip">আবার ভুল হয়ে গেছে</option><option value="sleep">ঘুমানোর আগে trigger</option></select><button class="primary" id="coachBtn">আমাকে গাইড করো</button><div class="coach" id="coach">তুমি একা নও। এখন শুধু পরের ভালো সিদ্ধান্তটি নাও।</div></article>
+<article class="card half"><div class="card-head"><div><h2>Guided Breathing</h2><span class="tag">60 SECOND RESET</span></div></div><div class="breath"><div><div class="breath-circle" id="breathCircle"><strong id="breathText">Ready?</strong></div><p class="muted" id="breathHint">শ্বাস ধীরে নাও, শরীরকে শান্ত হতে দাও।</p></div></div><div class="actions"><button class="primary" id="breathStart">Start breathing</button><button id="breathStop">Stop</button></div></article>
+<article class="card half"><div class="card-head"><div><h2>Milestones</h2><span class="tag">KEEP GOING</span></div></div><div id="milestones"><p class="pill">Day 1 · Start</p><p class="pill">Day 7 · First week</p><p class="pill">Day 30 · Momentum</p><p class="pill">Day 60 · Stronger habits</p><p class="pill">Day 90 · New chapter</p></div><div class="coach" id="milestoneMsg">তোমার প্রথম milestone হলো শুরু করা।</div></article>
+<article class="card full"><div class="card-head"><div><h2>Trigger Journal</h2><div class="muted">নিজেকে বিচার নয়—নিজেকে বোঝার জন্য লিখো।</div></div><span class="tag">PRIVATE NOTES</span></div><div class="two"><div><label class="muted" for="mood">আজকের mood</label><select id="mood" class="field"><option>Calm</option><option>Stressed</option><option>Lonely</option><option>Bored</option><option>Hopeful</option><option>Tempted</option></select></div><div><label class="muted" for="trigger">Trigger / সময়</label><select id="trigger" class="field"><option>Before sleep</option><option>Being alone</option><option>Stress</option><option>Social media</option><option>Boredom</option><option>Other</option></select></div></div><textarea class="field" id="journalText" rows="4" placeholder="আজ কী ঘটেছে? কী অনুভব করেছ? পরেরবার কী করতে পারো?"></textarea><div class="journal-meta"><span id="journalCount">0 characters</span><span>Saved locally on this device</span></div><div class="actions"><button class="primary" id="saveJournal">Save reflection</button><button id="clearJournal">Clear text</button></div><div class="history" id="history"></div></article>
+</section>
+
+<article class="card full" id="live-ai">
+ <div class="card-head"><div><h2>NEO Live AI Coach</h2><div class="muted">Real ChatGPT-powered conversation · বাংলা + English</div></div><span class="tag">LIVE AI</span></div>
+ <div id="aiStatus" class="muted" style="margin:12px 0">AI backend setup required before live chat can connect.</div>
+ <div id="aiMessages" style="height:300px;overflow:auto;background:#091321;border:1px solid #ffffff14;border-radius:15px;padding:13px;display:flex;flex-direction:column;gap:10px">
+  <div class="entry"><b>NEO AI</b><div>হ্যালো! তোমার recovery journey-তে আমি সাহায্য করতে প্রস্তুত। কী নিয়ে কথা বলতে চাও?</div></div>
+ </div>
+ <textarea id="aiInput" class="field" rows="3" maxlength="5000" placeholder="তোমার প্রশ্ন লিখো… / Type your message…"></textarea>
+ <div class="actions"><button class="primary" id="aiSend">Send message ↗</button><button id="aiClear">Clear chat</button></div>
+ <p class="muted" style="font-size:.78rem">Privacy: messages are sent to the configured AI backend for a reply. Do not share passwords, payment details, or highly sensitive personal information.</p>
+</article>
+
+<section class="fb"><div><strong>NEO Community · Stay connected</strong><p>Updates, encouragement and community connection on Facebook.</p></div><a href="https://www.facebook.com/share/1ASvqvGKNV/" target="_blank" rel="noopener noreferrer">Visit my Facebook ↗</a></section>
+<footer>NEO — Reclaim Your Life · Progress, not perfection.<div class="footer-links"><a href="https://www.facebook.com/share/1ASvqvGKNV/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="#tracker">90-day tracker</a><a href="#rescue">Emergency rescue</a></div><p>Personal self-reflection companion. Not medical advice or a replacement for professional care.<br>All tracker and journal data stays in this browser unless you export it.</p></footer>
+</main><div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id),KEY='neo_pro_state_v2',TODAY=new Date().toISOString().slice(0,10);
+let data=JSON.parse(localStorage.getItem(KEY)||'{"done":[],"missions":{},"journal":[]}');
+function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
+function toast(s){$('toast').textContent=s;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2200)}
+function render(){
+ let n=data.done.length,p=Math.round(n/90*100),missions=data.missions[TODAY]||[];
+ $('count').textContent=n;$('progress').style.width=p+'%';$('progressText').textContent=p+'% complete · '+(90-n)+' days to go';$('statProgress').textContent=p+'%';$('statDays').textContent=n+' / 90';$('statMissions').textContent=missions.filter(Boolean).length+' / 4';$('statEntries').textContent=data.journal.length;
+ let d=$('days');d.innerHTML='';for(let i=1;i<=90;i++){let e=document.createElement('div');e.className='day'+(data.done.includes(i)?' done':'');e.textContent=i;d.append(e)}
+ for(let i=0;i<4;i++){$('m'+i).checked=!!missions[i];$('m'+i).parentElement.classList.toggle('done',!!missions[i])}
+ $('milestoneMsg').textContent=n>=90?'90 days complete. Celebrate your progress and plan the next chapter.':n>=60?'দারুণ! তুমি ৬০ দিনের milestone পার করেছ।':n>=30?'৩০ দিনের momentum তৈরি হচ্ছে—চালিয়ে যাও।':n>=7?'প্রথম সপ্তাহ পার! ধারাবাহিকতা ধরে রাখো।':'তোমার প্রথম milestone হলো শুরু করা।';
+ $('history').innerHTML='';data.journal.slice(-5).reverse().forEach(x=>{let e=document.createElement('div');e.className='entry';let s=document.createElement('small');s.textContent=x.date+' · '+x.mood+' · '+x.trigger;let p=document.createElement('div');p.textContent=x.text;e.append(s,p);$('history').append(e)});
+}
+render();
+$('completeBtn').onclick=()=>{let next=data.done.length+1;if(next<=90){data.done.push(next);save();toast('Day '+next+' completed. Keep going!')}};
+$('undoBtn').onclick=()=>{if(data.done.length){data.done.pop();save();toast('Last day undone')}};
+for(let i=0;i<4;i++)$('m'+i).onchange=()=>{data.missions[TODAY]=data.missions[TODAY]||[];data.missions[TODAY][i]=$('m'+i).checked;save()};
+$('resetTimer').onclick=()=>{clearInterval(timerInterval);timerInterval=null;seconds=300;showTimer();$('timerMsg').textContent='ফোন নামাও, উঠে দাঁড়াও, জায়গা বদলাও।'};
+let seconds=300,timerInterval=null;function showTimer(){$('timer').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');$('timerRing').style.setProperty('--timer-pct',((300-seconds)/300*100)+'%')}
+$('startTimer').onclick=()=>{if(timerInterval)return;timerInterval=setInterval(()=>{seconds=Math.max(0,seconds-1);showTimer();if(!seconds){clearInterval(timerInterval);timerInterval=null;$('timerMsg').textContent='তুমি ৫ মিনিট পার করেছ। ভালো কাজ!';toast('You made it through this moment.')}},1000)};
+$('pauseTimer').onclick=()=>{clearInterval(timerInterval);timerInterval=null};$('resetTimer').onclick();
+const tips={urge:'এখনই জায়গা বদলাও। ফোনটি দূরে রাখো, পানি পান করো এবং ৫ মিনিটের Rescue timer চালু করো। urge একটি অনুভূতি—এটি স্থায়ী নয়।',stress:'কাঁধ ঢিলা করো। ৪ সেকেন্ডে শ্বাস নাও, ৬ সেকেন্ডে ছাড়ো। এরপর চাপের কারণটি এক লাইনে লিখে ফেলো।',bored:'একটি ১০ মিনিটের কাজ বেছে নাও: হাঁটা, গোসল, ঘর গুছানো অথবা পরিচিত কাউকে ফোন করা।',slip:'একটি setback তোমার আগের অগ্রগতি মুছে দেয় না। নিজেকে অপমান নয়—কী trigger হয়েছিল তা বোঝো, তারপর আবার শুরু করো।',sleep:'ঘুমানোর ৩০ মিনিট আগে ফোন চার্জে দূরে রাখো। বিছানায় স্ক্রল নয়; বই পড়ো বা breathing exercise করো।'};
+$('coachBtn').onclick=()=>{$('coach').textContent=tips[$('feeling').value]};
+let breathInterval=null,phase=0;function breathStep(){let phases=[['শ্বাস নাও','৪ সেকেন্ড',true,4],['ধরে রাখো','২ সেকেন্ড',true,2],['ধীরে ছাড়ো','৬ সেকেন্ড',false,6]];let q=phases[phase%3];$('breathText').textContent=q[0];$('breathHint').textContent=q[1];$('breathCircle').classList.toggle('expand',q[2]);phase++;breathInterval=setTimeout(breathStep,q[3]*1000)}
+$('breathStart').onclick=()=>{if(!breathInterval){phase=0;breathStep()}};$('breathStop').onclick=()=>{clearTimeout(breathInterval);breathInterval=null;$('breathText').textContent='Ready?';$('breathHint').textContent='শ্বাস ধীরে নাও, শরীরকে শান্ত হতে দাও।';$('breathCircle').classList.remove('expand')};
+$('journalText').oninput=()=>{$('journalCount').textContent=$('journalText').value.length+' characters'};
+$('saveJournal').onclick=()=>{let t=$('journalText').value.trim();if(!t){toast('আগে কিছু লিখে নাও');return}data.journal.push({date:new Date().toLocaleString(),mood:$('mood').value,trigger:$('trigger').value,text:t});save();$('journalText').value='';$('journalCount').textContent='0 characters';toast('Reflection saved on this device')};
+$('clearJournal').onclick=()=>{$('journalText').value='';$('journalCount').textContent='0 characters'};
+$('exportBtn').onclick=()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='neo-recovery-backup.json';a.click();URL.revokeObjectURL(a.href);toast('Backup exported')};
+let english=false;$('langBtn').onclick=()=>{english=!english;$('heroTitle').textContent=english?'Take back control, starting today.':'আজ থেকেই নিজের নিয়ন্ত্রণ ফিরে পাও।';$('heroSub').textContent=english?'You do not have to change everything in one day. One better choice, every day.':'একদিনে সব বদলাতে হবে না। প্রতিদিন একটি ভালো সিদ্ধান্ত—এভাবেই তৈরি হয় নতুন অভ্যাস, আত্মবিশ্বাস এবং স্বাধীনতা।';toast(english?'English hero text enabled':'বাংলা লেখা চালু')};
+
+// NEO Live AI chat. Replace the URL below after deploying worker.js.
+// Keep the OpenAI API key ONLY as a backend secret; never paste it here.
+const NEO_API_URL = "https://flat-frog-1280neo-ai-backend.shahjahantkod.workers.dev/api/chat";
+let aiHistory=[];
+function aiBubble(role,content){
+ const el=document.createElement('div');el.className='entry '+(role==='user'?'user':'assistant');
+ const b=document.createElement('b');b.textContent=role==='user'?'You':'NEO AI';
+ const t=document.createElement('div');t.textContent=content;el.append(b,t);$('aiMessages').append(el);$('aiMessages').scrollTop=$('aiMessages').scrollHeight;
+}
+$('aiSend').onclick=async()=>{
+ const message=$('aiInput').value.trim();if(!message)return;
+ if(NEO_API_URL.startsWith('PASTE_')){$('aiStatus').textContent='Live AI চালু করতে README-এর backend setup শেষ করে NEO_API_URL বসাতে হবে।';toast('AI backend setup required');return}
+ aiBubble('user',message);aiHistory.push({role:'user',content:message});$('aiInput').value='';$('aiSend').disabled=true;$('aiStatus').textContent='NEO AI is thinking…';
+ try{
+  const res=await fetch(NEO_API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:aiHistory})});
+  const payload=await res.json();if(!res.ok)throw new Error(payload.error||'Request failed');
+  aiHistory.push({role:'assistant',content:payload.reply});aiBubble('assistant',payload.reply);$('aiStatus').textContent='Connected · ChatGPT-powered';
+ }catch(e){$('aiStatus').textContent='Connection error: '+e.message;toast('AI connection failed')}
+ finally{$('aiSend').disabled=false}
+};
+$('aiInput').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('aiSend').click()}});
+$('aiClear').onclick=()=>{aiHistory=[];$('aiMessages').innerHTML='';aiBubble('assistant','আবার শুরু করি। কীভাবে সাহায্য করতে পারি?')};
+
+</script></body></html>
